@@ -1,0 +1,215 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Theme variables */
+:root {
+  --bg: #0b1220;
+  --text: #e8eefc;
+  --muted: rgba(232, 238, 252, 0.7);
+
+  --card: rgba(255, 255, 255, 0.06);
+  --border: rgba(255, 255, 255, 0.12);
+
+  --primary: #3b82f6;
+  --secondary: rgba(255, 255, 255, 0.10);
+  --secondaryHover: rgba(255, 255, 255, 0.18);
+
+  --danger: #ef4444;
+}
+
+body.light {
+  --bg: #f7f8fc;
+  --text: #111827;
+  --muted: rgba(17, 24, 39, 0.65);
+
+  --card: rgba(0, 0, 0, 0.04);
+  --border: rgba(0, 0, 0, 0.10);
+
+  --primary: #2563eb;
+  --secondary: rgba(0, 0, 0, 0.06);
+  --secondaryHover: rgba(0, 0, 0, 0.12);
+
+  --danger: #dc2626;
+}
+
+body {
+  width: 360px;
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.app {
+  padding: 14px;
+}
+
+/* Header */
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.header h1 {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.subtitle {
+  font-size: 12px;
+  opacity: 0.85;
+  margin-top: 3px;
+  color: var(--muted);
+}
+
+.themeToggle {
+  width: 34px;
+  height: 34px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  cursor: pointer;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Composer */
+.composer {
+  margin-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+textarea {
+  width: 100%;
+  min-height: 80px;
+  resize: none;
+  padding: 10px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--text);
+  outline: none;
+  font-size: 13px;
+}
+
+textarea::placeholder {
+  color: var(--muted);
+}
+
+#saveBtn {
+  width: 100%;
+  padding: 10px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  font-weight: 700;
+  background: var(--primary);
+  color: white;
+  transition: transform 0.08s ease;
+}
+
+#saveBtn:active {
+  transform: scale(0.98);
+}
+
+/* Action buttons */
+.actionsRow {
+  display: flex;
+  gap: 8px;
+}
+
+.secondaryBtn {
+  flex: 1;
+  padding: 8px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--secondary);
+  color: var(--text);
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.secondaryBtn:hover {
+  background: var(--secondaryHover);
+}
+
+/* Notes */
+.listSection {
+  margin-top: 14px;
+}
+
+.listTitle {
+  font-size: 13px;
+  margin-bottom: 8px;
+  opacity: 0.9;
+  color: var(--muted);
+}
+
+.notesList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.noteItem {
+  position: relative;
+  padding: 12px;
+  border-radius: 14px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  font-size: 13px;
+  line-height: 1.4;
+  word-break: break-word;
+}
+
+/* Delete small corner button (always visible) */
+.deleteBtn {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+
+  width: 20px;
+  height: 20px;
+  border-radius: 999px;
+  border: none;
+
+  background: var(--secondary);
+  color: var(--text);
+  font-size: 12px;
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.deleteBtn:hover {
+  background: var(--secondaryHover);
+}
+
+/* Empty state */
+.emptyState {
+  margin-top: 10px;
+  font-size: 12px;
+  opacity: 0.75;
+  text-align: center;
+  color: var(--muted);
+}
+
+.footer {
+  margin-top: 12px;
+  text-align: center;
+  font-size: 11px;
+  opacity: 0.65;
+  color: var(--muted);
+}

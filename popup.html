@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CS50 Quick Notes</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+
+<body>
+  <div class="app">
+    <header class="header">
+      <div>
+        <h1>Quick Notes</h1>
+        <p class="subtitle">Save small notes instantly ✍️</p>
+      </div>
+
+      <button id="themeToggle" class="themeToggle" title="Toggle Theme">
+        🌙
+      </button>
+    </header>
+
+    <section class="composer">
+      <textarea id="noteInput" placeholder="Write a note..."></textarea>
+      <button id="saveBtn">Save Note</button>
+
+      <div class="actionsRow">
+        <button id="clearBtn" class="secondaryBtn">Clear All</button>
+        <button id="exportTxtBtn" class="secondaryBtn">Export .txt</button>
+        <button id="exportJsonBtn" class="secondaryBtn">Export .json</button>
+      </div>
+    </section>
+
+    <section class="listSection">
+      <h2 class="listTitle">Your Notes</h2>
+      <ul id="notesList" class="notesList"></ul>
+      <p id="emptyState" class="emptyState">No notes yet. Add your first note 🙂</p>
+    </section>
+
+    <footer class="footer">
+      <span class="hint">Shortcut: Ctrl+Shift+Y</span>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
